@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Política de Privacidad de MexON — Plataforma de gestión deportiva">
+  <meta name="robots" content="index, follow">
+  <title>Política de Privacidad — MexON</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --brand: #1A237E;
+      --brand-light: #3949AB;
+      --text: #1A1A2E;
+      --text-secondary: #4A4A5E;
+      --text-tertiary: #757575;
+      --bg: #FFFFFF;
+      --bg-soft: #F5F7FC;
+      --border: #E5E7EB;
+      --accent: #E65100;
+    }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Poppins',
+                   Roboto, 'Helvetica Neue', Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg-soft);
+      line-height: 1.65;
+      font-size: 16px;
+    }
+    .container { max-width: 780px; margin: 0 auto; padding: 0 20px; }
+
+    header {
+      background: linear-gradient(135deg, var(--brand) 0%, var(--brand-light) 100%);
+      color: white;
+      padding: 60px 20px 50px;
+      text-align: center;
+    }
+    header .logo {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 72px; height: 72px;
+      background: white; color: var(--brand);
+      border-radius: 20px;
+      font-size: 34px; font-weight: 800;
+      margin-bottom: 20px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+    }
+    header h1 {
+      font-size: 32px; font-weight: 800;
+      letter-spacing: -0.5px;
+      margin-bottom: 8px;
+    }
+    header p { color: rgba(255,255,255,0.85); font-size: 15px; }
+
+    main {
+      background: var(--bg);
+      margin: -30px auto 40px;
+      max-width: 780px;
+      border-radius: 20px;
+      padding: 40px 32px 32px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+      position: relative;
+    }
+
+    .updated {
+      display: inline-block;
+      background: var(--bg-soft);
+      color: var(--text-secondary);
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 24px;
+    }
+
+    .intro {
+      color: var(--text-secondary);
+      font-size: 15px;
+      margin-bottom: 32px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    nav.toc {
+      background: var(--bg-soft);
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin-bottom: 40px;
+    }
+    nav.toc h2 {
+      font-size: 13px;
+      color: var(--brand);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 12px;
+    }
+    nav.toc ol { list-style: none; counter-reset: idx; }
+    nav.toc li { counter-increment: idx; margin: 6px 0; }
+    nav.toc li::before {
+      content: counter(idx) '.';
+      color: var(--brand-light);
+      font-weight: 700;
+      margin-right: 8px;
+    }
+    nav.toc a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      transition: color 0.15s;
+    }
+    nav.toc a:hover { color: var(--brand); }
+
+    section { margin-bottom: 36px; scroll-margin-top: 20px; }
+    section h2 {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--brand);
+      margin-bottom: 12px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid var(--brand-light);
+    }
+    section p { margin-bottom: 12px; color: var(--text); font-size: 15px; }
+    section ul, section ol { margin: 12px 0 12px 24px; }
+    section li { margin-bottom: 8px; font-size: 15px; }
+
+    .highlight-box {
+      background: rgba(230, 81, 0, 0.08);
+      border-left: 4px solid var(--accent);
+      padding: 14px 18px;
+      margin: 20px 0;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+    .highlight-box strong { color: var(--accent); }
+
+    footer {
+      text-align: center;
+      padding: 30px 20px 40px;
+      color: var(--text-tertiary);
+      font-size: 13px;
+    }
+    footer a { color: var(--brand); text-decoration: none; font-weight: 600; }
+    footer a:hover { text-decoration: underline; }
+
+    @media (max-width: 640px) {
+      header { padding: 40px 20px 40px; }
+      header h1 { font-size: 24px; }
+      main { padding: 28px 22px 24px; margin-top: -20px; border-radius: 16px; }
+      section h2 { font-size: 17px; }
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --text: #F0F0F5;
+        --text-secondary: #B0B0C0;
+        --text-tertiary: #8A8A9A;
+        --bg: #1A1A2E;
+        --bg-soft: #10101E;
+        --border: #2A2A3E;
+      }
+      body { background: #0A0A16; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">M</div>
+    <h1>Política de Privacidad</h1>
+    <p>MexON — Plataforma de Gestión Deportiva</p>
+  </header>
+
+  <main class="container">
+    <div class="updated">Última actualización: Julio 2026 · Versión 1.1</div>
+
+    <div class="intro">
+      En MexON respetamos tu privacidad y nos comprometemos a proteger los datos
+      personales que recabamos para operar la plataforma. Este documento explica
+      qué información recopilamos, cómo la usamos, con quién la compartimos y
+      qué derechos tienes sobre ella.
+    </div>
+
+    <nav class="toc">
+      <h2>Índice</h2>
+      <ol>
+        <li><a href="#responsable">Responsable del tratamiento</a></li>
+        <li><a href="#datos">Datos que recopilamos</a></li>
+        <li><a href="#finalidad">Cómo usamos tus datos</a></li>
+        <li><a href="#fotos">Fotografías e imágenes</a></li>
+        <li><a href="#terceros">Servicios de terceros</a></li>
+        <li><a href="#push">Notificaciones push</a></li>
+        <li><a href="#analytics">Analítica y mejora del servicio</a></li>
+        <li><a href="#iap">Compras dentro del app</a></li>
+        <li><a href="#retencion">Conservación de datos</a></li>
+        <li><a href="#seguridad">Seguridad</a></li>
+        <li><a href="#menores">Menores de edad</a></li>
+        <li><a href="#derechos">Tus derechos (ARCO)</a></li>
+        <li><a href="#cambios">Cambios a esta política</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ol>
+    </nav>
+
+    <section id="responsable">
+      <h2>1. Responsable del tratamiento</h2>
+      <p>
+        MexON es una plataforma tecnológica operada por sus propietarios,
+        residentes en México. Actúa como intermediario tecnológico entre las
+        organizaciones deportivas (ligas) y sus participantes (coaches,
+        capitanes, jugadores, árbitros y personal administrativo).
+      </p>
+      <p>
+        Cada organización deportiva registrada en MexON es la responsable
+        primaria de los datos personales de sus participantes. MexON procesa
+        los datos por cuenta y orden de dichas organizaciones.
+      </p>
+    </section>
+
+    <section id="datos">
+      <h2>2. Datos que recopilamos</h2>
+      <p>Al utilizar MexON recabamos los siguientes datos personales:</p>
+      <ul>
+        <li><strong>Identificación:</strong> nombre completo, CURP, fecha y lugar de nacimiento, sexo.</li>
+        <li><strong>Contacto:</strong> correo electrónico y número telefónico.</li>
+        <li><strong>Fotografía:</strong> foto de perfil del participante (jugador, coach, árbitro).</li>
+        <li><strong>Deportiva:</strong> equipo, rama, categoría, división, número de jersey, estadísticas de juego.</li>
+        <li><strong>Técnica:</strong> token de dispositivo para notificaciones push, identificador único del dispositivo, versión del app.</li>
+        <li><strong>De pago:</strong> registros internos de créditos comprados (MexON no almacena información bancaria ni de tarjetas).</li>
+      </ul>
+    </section>
+
+    <section id="finalidad">
+      <h2>3. Cómo usamos tus datos</h2>
+      <p>Utilizamos tus datos personales exclusivamente para:</p>
+      <ul>
+        <li>Identificar a los participantes de tu liga y evitar duplicidades (verificación de CURP).</li>
+        <li>Generar credenciales, roles de juegos, standings y estadísticas.</li>
+        <li>Enviar notificaciones sobre eventos relevantes (aprobación de equipo, próximos partidos, cambios de horario, sanciones).</li>
+        <li>Emitir comprobantes de pago internos de la organización.</li>
+        <li>Mejorar el funcionamiento del app mediante analítica agregada y anónima.</li>
+      </ul>
+      <p>
+        <strong>No vendemos, rentamos ni compartimos tus datos con terceros
+        ajenos a la organización deportiva</strong>, salvo cuando lo exija una
+        autoridad competente.
+      </p>
+    </section>
+
+    <section id="fotos">
+      <h2>4. Fotografías e imágenes</h2>
+      <p>
+        Las fotografías subidas a MexON son de uso exclusivo para identificación
+        dentro de la liga deportiva. Al subir una fotografía, el usuario declara
+        contar con el consentimiento del titular de la imagen.
+      </p>
+      <p>
+        Las imágenes <strong>no se utilizan con fines publicitarios</strong> ni
+        se comparten públicamente fuera del sistema. Las fotografías de partidos
+        subidas a la galería pública son visibles solo dentro del app.
+      </p>
+    </section>
+
+    <section id="terceros">
+      <h2>5. Servicios de terceros</h2>
+      <p>
+        MexON utiliza servicios de infraestructura de terceros para operar.
+        Estos proveedores cumplen con estándares internacionales de seguridad:
+      </p>
+      <ul>
+        <li><strong>Google Firebase</strong> (Firestore, Authentication, Cloud Storage, Cloud Messaging, Analytics, Cloud Functions): almacenamiento cifrado, autenticación y sincronización en tiempo real.</li>
+        <li><strong>Apple Push Notification service (APNs)</strong>: entrega de notificaciones push a dispositivos iOS.</li>
+        <li><strong>SendGrid</strong>: envío de correos electrónicos transaccionales (invitaciones a coaches, restablecimiento de contraseña).</li>
+        <li><strong>Apple App Store</strong>: procesamiento de compras dentro de la aplicación.</li>
+      </ul>
+      <p>
+        Estos servicios se apegan a sus propias políticas de privacidad y a
+        estándares regulatorios (GDPR, LFPDPPP, CCPA).
+      </p>
+    </section>
+
+    <section id="push">
+      <h2>6. Notificaciones push</h2>
+      <p>
+        MexON puede enviar notificaciones push a tu dispositivo para avisarte
+        de eventos relevantes:
+      </p>
+      <ul>
+        <li>Aprobaciones de equipo o jugador.</li>
+        <li>Publicación de nuevos horarios de juego.</li>
+        <li>Recordatorios de partidos próximos.</li>
+        <li>Sanciones y expulsiones.</li>
+        <li>Resultados de partidos.</li>
+      </ul>
+      <p>
+        Puedes desactivar las notificaciones en cualquier momento desde los
+        ajustes del sistema operativo de tu dispositivo (Ajustes → Notificaciones
+        → MexON).
+      </p>
+    </section>
+
+    <section id="analytics">
+      <h2>7. Analítica y mejora del servicio</h2>
+      <p>
+        Utilizamos Firebase Analytics para recopilar información
+        <strong>agregada y anónima</strong> sobre el uso del app: pantallas
+        visitadas, funciones utilizadas, tiempos de respuesta y datos técnicos
+        que nos ayudan a mejorar el producto.
+      </p>
+      <div class="highlight-box">
+        Estos datos <strong>NO incluyen contenido personal</strong> como
+        fotografías, CURPs, contraseñas ni datos identificables individualmente.
+      </div>
+    </section>
+
+    <section id="iap">
+      <h2>8. Compras dentro del app (In-App Purchases)</h2>
+      <p>
+        MexON opera bajo un modelo de créditos que el dueño de la liga
+        adquiere a través de las tiendas oficiales (App Store / Google Play):
+      </p>
+      <ul>
+        <li><strong>Crédito de torneo:</strong> habilita la creación de un torneo.</li>
+        <li><strong>Crédito de equipo:</strong> habilita la inscripción de un equipo a un torneo.</li>
+      </ul>
+      <p>
+        Los créditos consumidos <strong>no son reembolsables</strong> por parte
+        de MexON. Las políticas de reembolso de Apple y Google Play aplican de
+        forma independiente y deben tramitarse directamente con la tienda
+        correspondiente.
+      </p>
+      <p>
+        MexON no procesa cobros de coaches o jugadores directamente. El dueño
+        de la liga cobra a sus participantes por los medios que considere
+        pertinentes fuera de la aplicación.
+      </p>
+    </section>
+
+    <section id="retencion">
+      <h2>9. Conservación de datos</h2>
+      <p>
+        Conservamos tus datos personales mientras seas participante activo de
+        una liga. Los registros históricos (estadísticas, resultados,
+        campeones) se conservan indefinidamente para mantener la integridad
+        del histórico deportivo, salvo solicitud expresa de eliminación.
+      </p>
+      <p>
+        Al ser eliminado de una organización, tus datos pueden anonimizarse
+        pero los registros de partidos y campeonatos permanecen en el sistema.
+      </p>
+    </section>
+
+    <section id="seguridad">
+      <h2>10. Seguridad</h2>
+      <p>
+        Implementamos medidas técnicas y organizativas para proteger tus
+        datos personales:
+      </p>
+      <ul>
+        <li>Comunicación cifrada TLS/HTTPS entre el app y los servidores.</li>
+        <li>Datos almacenados en Firestore con cifrado en reposo.</li>
+        <li>Reglas de acceso granulares que limitan quién puede leer y escribir cada tipo de dato.</li>
+        <li>Autenticación mediante Firebase Auth con contraseñas hasheadas.</li>
+        <li>Tokens de sesión revocables al cerrar sesión.</li>
+      </ul>
+    </section>
+
+    <section id="menores">
+      <h2>11. Menores de edad</h2>
+      <p>
+        La plataforma puede contener registros de jugadores menores de edad.
+        El coach o tutor legal es responsable de autorizar el registro de la
+        información personal del menor. La organización deportiva deberá
+        contar con los consentimientos correspondientes conforme a la
+        legislación aplicable (LFPDPPP en México, COPPA en Estados Unidos si
+        aplica).
+      </p>
+    </section>
+
+    <section id="derechos">
+      <h2>12. Tus derechos (ARCO)</h2>
+      <p>
+        De acuerdo con la Ley Federal de Protección de Datos Personales en
+        Posesión de los Particulares (México) y regulaciones similares
+        internacionales, tienes derecho a:
+      </p>
+      <ul>
+        <li><strong>Acceder</strong> a tus datos personales y saber cómo se usan.</li>
+        <li><strong>Rectificar</strong> datos incorrectos.</li>
+        <li><strong>Cancelar</strong> tu cuenta y solicitar la eliminación de tus datos.</li>
+        <li><strong>Oponerte</strong> al tratamiento de tus datos para fines específicos.</li>
+      </ul>
+      <p>
+        Para ejercer estos derechos, contacta al administrador de tu liga o
+        escríbenos a <a href="mailto:contacto@mex-on.com" style="color:#3949AB;">contacto@mex-on.com</a>.
+        Responderemos en un plazo máximo de 20 días hábiles.
+      </p>
+    </section>
+
+    <section id="cambios">
+      <h2>13. Cambios a esta política</h2>
+      <p>
+        Podemos actualizar esta Política de Privacidad para reflejar cambios en
+        nuestras prácticas o por requisitos legales. Cuando hagamos cambios
+        sustanciales te avisaremos dentro del app o por correo electrónico.
+      </p>
+      <p>
+        El uso continuado del app después de dichas actualizaciones constituye
+        la aceptación de la nueva versión.
+      </p>
+    </section>
+
+    <section id="contacto">
+      <h2>14. Contacto</h2>
+      <p>
+        Si tienes preguntas, comentarios o inquietudes sobre esta Política de
+        Privacidad, o quieres ejercer alguno de tus derechos ARCO, contáctanos:
+      </p>
+      <p style="font-size:16px; padding:14px 18px; background:var(--bg-soft); border-radius:10px; margin-top:12px;">
+        📧 <a href="mailto:contacto@mex-on.com" style="color:var(--brand); font-weight:600;">contacto@mex-on.com</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 MexON — Todos los derechos reservados<br>
+    <a href="mailto:contacto@mex-on.com">contacto@mex-on.com</a>
+  </footer>
+</body>
+</html>
